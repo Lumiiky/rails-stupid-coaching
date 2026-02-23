@@ -1,0 +1,9 @@
+<div class="p-3 mb-2 border-start border-5 border-light">
+  <p><%= @question %></p>
+  <p>- You</p>
+</div>
+<div class="p-3 mb-2 border-start border-5 border-light bg-warning">
+  <p class="fw-bold"><%= @response %></p>
+  <p>- Your coach</p>
+</div>
+  <%= link_to "Ask a new question", ask_path %>
